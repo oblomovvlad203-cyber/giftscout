@@ -20,7 +20,8 @@ const T = {
     more_calc: 'Калькулятор', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴', more_game: 'Угадай цену', more_game_s: 'мини-игра', more_shop: 'Магазин Telegram', more_shop_s: 'обычные подарки',
     more_lang: 'Язык', more_lang_s: 'RU · UA · EN', more_bot: 'Открыть бота', more_bot_s: 'уведомления, трейды', game_q: 'Сколько стоит самый дешёвый', score: 'Очки', next: 'Дальше ▶',
     right: '✅ Правильно!', wrong: '❌ Нет, правильно', added: 'Добавлено', removed: 'Убрано', copied: 'Готово', shop_title: '🎁 Магазин Telegram', limited: 'осталось',
-    info: 'Только информация — не совет, что покупать.', d24: '24 ч', d7: '7 дней', nodata: 'мало данных для графика' },
+    info: 'Только информация — не совет, что покупать.', d24: '24 ч', d7: '7 дней', nodata: 'мало данных для графика',
+    rarity: 'Редкость', total_of: 'Всего таких', of: 'из', buy_model: 'Купить эту модель', gift_from: 'Подарок от', choose_lang: 'Выбери язык', leader: '🚀 Лидер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 К подарку', rare_hint: 'Редкие модели обычно дороже — точная цена по кнопке «Купить».' },
   uk: { nav_home: 'Вітрина', nav_fav: 'Обране', nav_port: 'Портфель', nav_wallet: 'Гаманець', nav_more: 'Ще',
     search: 'Знайти подарунок…', all: 'Усі', up: '📈 Ростуть', down: '📉 Падають', top: '🏆 Дорогі', cheap: '🪙 Дешеві', favs: '⭐ Обране',
     cols: 'колекцій', rising: 'ростуть', falling: 'падають', from: 'від', buy: 'Купити від', fav_add: '⭐ В обране', fav_del: '💔 Прибрати',
@@ -32,7 +33,8 @@ const T = {
     more_calc: 'Калькулятор', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴', more_game: 'Вгадай ціну', more_game_s: 'міні-гра', more_shop: 'Магазин Telegram', more_shop_s: 'звичайні подарунки',
     more_lang: 'Мова', more_lang_s: 'RU · UA · EN', more_bot: 'Відкрити бота', more_bot_s: 'сповіщення, трейди', game_q: 'Скільки коштує найдешевший', score: 'Очки', next: 'Далі ▶',
     right: '✅ Правильно!', wrong: '❌ Ні, правильно', added: 'Додано', removed: 'Прибрано', copied: 'Готово', shop_title: '🎁 Магазин Telegram', limited: 'залишилось',
-    info: 'Лише інформація — не порада, що купувати.', d24: '24 г', d7: '7 днів', nodata: 'мало даних для графіка' },
+    info: 'Лише інформація — не порада, що купувати.', d24: '24 г', d7: '7 днів', nodata: 'мало даних для графіка',
+    rarity: 'Рідкість', total_of: 'Усього таких', of: 'з', buy_model: 'Купити цю модель', gift_from: 'Подарунок від', choose_lang: 'Обери мову', leader: '🚀 Лідер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 До подарунка', rare_hint: 'Рідкісні моделі зазвичай дорожчі — точна ціна за кнопкою «Купити».' },
   en: { nav_home: 'Showcase', nav_fav: 'Favorites', nav_port: 'Portfolio', nav_wallet: 'Wallet', nav_more: 'More',
     search: 'Find a gift…', all: 'All', up: '📈 Rising', down: '📉 Falling', top: '🏆 Expensive', cheap: '🪙 Cheap', favs: '⭐ Favorites',
     cols: 'collections', rising: 'rising', falling: 'falling', from: 'from', buy: 'Buy from', fav_add: '⭐ Favorite', fav_del: '💔 Remove',
@@ -44,7 +46,8 @@ const T = {
     more_calc: 'Calculator', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴', more_game: 'Guess the price', more_game_s: 'mini game', more_shop: 'Telegram store', more_shop_s: 'regular gifts',
     more_lang: 'Language', more_lang_s: 'RU · UA · EN', more_bot: 'Open the bot', more_bot_s: 'alerts, trades', game_q: 'How much is the cheapest', score: 'Score', next: 'Next ▶',
     right: '✅ Correct!', wrong: '❌ No, it’s', added: 'Added', removed: 'Removed', copied: 'Done', shop_title: '🎁 Telegram store', limited: 'left',
-    info: 'Info only — not advice on what to buy.', d24: '24 h', d7: '7 days', nodata: 'not enough data for a chart' },
+    info: 'Info only — not advice on what to buy.', d24: '24 h', d7: '7 days', nodata: 'not enough data for a chart',
+    rarity: 'Rarity', total_of: 'Total of these', of: 'of', buy_model: 'Buy this model', gift_from: 'Gift from', choose_lang: 'Choose language', leader: '🚀 Top of the day', outsider: '🧊 Worst of the day', back_gift: '🎁 To gift', rare_hint: 'Rare models are usually pricier — see the exact price via «Buy».' },
 };
 let lang = 'ru';
 const t = k => (T[lang] && T[lang][k]) || T.ru[k] || k;
@@ -86,7 +89,16 @@ const haptic = (k = 'light') => { try { tg.HapticFeedback.impactOccurred(k); } c
 function toast(s) { const el = $('#toast'); el.textContent = s; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 1600); }
 const open = u => { try { tg.openLink(u); } catch { window.open(u, '_blank'); } };
 function setTab(name) { document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.tab === name)); }
-function applyLang() { document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); }); }
+function langSheet() {
+  const old = document.getElementById('sheet'); if (old) old.remove();
+  const el = document.createElement('div'); el.id = 'sheet';
+  el.innerHTML = `<div class="sheet-box"><h3>🌍 ${t('choose_lang')}</h3>${[['ru', '🇷🇺 Русский'], ['uk', '🇺🇦 Українська'], ['en', '🇬🇧 English']].map(([l, s]) => `<button data-l="${l}" class="${lang === l ? 'on' : ''}">${s}</button>`).join('')}</div>`;
+  el.onclick = e => { const b = e.target.closest('button'); if (b) { lang = b.dataset.l; store.set('lang', lang); applyLang(); haptic('medium'); route(); } if (b || e.target === el) el.remove(); };
+  document.body.appendChild(el);
+}
+const FLAG = { ru: '🇷🇺', uk: '🇺🇦', en: '🇬🇧' };
+function applyLang() {
+  const lb = document.getElementById('langbtn'); if (lb) lb.textContent = FLAG[lang] || '🌍'; document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); }); }
 function mainButton(text, fn) {
   if (!tg || !tg.MainButton) return;
   tg.MainButton.offClick(mainButton.fn || (() => {}));
@@ -119,6 +131,8 @@ function home() {
   view.innerHTML = `
     <div class="hero"><div class="stat"><b>${D.cols.length}</b><span>${t('cols')}</span></div>
       <div class="stat"><b class="up">${up}</b><span>${t('rising')}</span></div><div class="stat"><b class="down">${down}</b><span>${t('falling')}</span></div></div>
+    ${(() => { const w = D.cols.filter(c => c.d); const b = [...w].sort((x, y) => y.d - x.d)[0], o = [...w].sort((x, y) => x.d - y.d)[0];
+      return b && o && b.d > 0 && o.d < 0 ? `<div class="duo"><a href="#/g/${b.s}" class="mini"><img src="${img(b)}" alt=""><div><small>${t('leader')}</small><b>${esc(b.n)}</b>${chg(b.d)}</div></a><a href="#/g/${o.s}" class="mini"><img src="${img(o)}" alt=""><div><small>${t('outsider')}</small><b>${esc(o.n)}</b>${chg(o.d)}</div></a></div>` : ''; })()}
     <label class="search">🔍<input id="q" placeholder="${t('search')}" value="${esc(query)}"></label>
     <div class="chips">${['all', 'up', 'down', 'top', 'cheap', 'fav'].map(k => `<button class="chip ${tab === k ? 'on' : ''}" data-tab="${k}">${t(k === 'fav' ? 'favs' : k)}</button>`).join('')}</div>
     <div class="grid">${list.map(card).join('') || `<div class="empty"><div>🔍</div>${t('no_fav')}</div>`}</div>
@@ -142,6 +156,38 @@ function chartSvg(points) {
     <text x="4" y="12" fill="#94a3b8" font-size="10">${ton(mx)}</text><text x="4" y="${H - 2}" fill="#94a3b8" font-size="10">${ton(mn)}</text></svg>`;
 }
 const rarity = p => p <= 0.5 ? '💎' : p <= 1 ? '🟣' : p <= 2 ? '🔵' : '⚪';
+const MODELS = {};
+async function modelsOf(c) {
+  if (!MODELS[c.s]) { const ms = await (await fetch(`data/models/${c.s}.json`)).json(); MODELS[c.s] = [...ms].sort((x, y) => x.c - y.c || x.n.localeCompare(y.n)); }
+  return MODELS[c.s];
+}
+const modelImg = (c, m) => `${IMG}/${c.s}/models/${shortName(m.n)}.png`;
+const fallback = c => `onerror="this.onerror=null;this.src='${img(c)}';this.style.opacity=.35"`;
+const modelBuy = (c, m) => `https://fragment.com/gifts/${c.s}?sort=price_asc&filter=sale&attr%5BModel%5D=${encodeURIComponent(JSON.stringify([m.n]))}`;
+async function model(slug, idx) {
+  const c = bySlug(slug);
+  if (!c) return home();
+  setTab('home'); backButton(true);
+  let ms; try { ms = await modelsOf(c); } catch { return gift(slug); }
+  const n = ms.length, i = Math.min(Math.max(0, idx), n - 1), m = ms[i];
+  const total = ms.reduce((s, x) => s + x.c, 0) || 1, p = m.c / total * 100;
+  view.innerHTML = `
+    <div class="gift-hero"><img src="${modelImg(c, m)}" ${fallback(c)} alt=""><h1>${rarity(p)} ${esc(m.n)}</h1><div class="hint">${esc(c.n)}</div></div>
+    <div class="hero" style="margin-top:12px"><div class="stat"><b>${nf(p, p < 1 ? 2 : 1)}%</b><span>${t('rarity')}</span></div>
+      <div class="stat"><b>${nf(m.c)}</b><span>${t('total_of')}</span></div><div class="stat"><b>#${i + 1}</b><span>${t('of')} ${n}</span></div></div>
+    <div class="panel"><div class="hint">${t('gift_from')}</div><div class="price-big" style="margin:4px 0">💎 ${ton(c.f)} TON</div>
+      <div class="price-row" style="justify-content:flex-start"><span>⭐ ${stars(c.f)}</span><span>💵 ${usd(c.f)}</span><span>🇺🇦 ${uah(c.f)}</span></div>
+      <p class="hint">${t('rare_hint')}</p></div>
+    <div class="row-btns" style="grid-template-columns:1fr 1fr 1fr"><a class="btn" href="#/m/${c.s}/${(i - 1 + n) % n}">◀️</a><a class="btn" href="#/g/${c.s}">${t('back_gift')}</a><a class="btn" href="#/m/${c.s}/${(i + 1) % n}">▶️</a></div>
+    <button class="btn primary big" id="buy">🛒 ${t('buy_model')}</button>`;
+  $('#buy').onclick = () => open(modelBuy(c, m));
+  mainButton(`🛒 ${t('buy_model')}`, () => open(modelBuy(c, m)));
+  // свайп влево/вправо — соседняя модель
+  let x0 = null;
+  view.ontouchstart = e => { x0 = e.touches[0].clientX; };
+  view.ontouchend = e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 60) location.hash = `#/m/${c.s}/${(i + (dx < 0 ? 1 : -1) + n) % n}`; };
+  window.scrollTo(0, 0);
+}
 async function gift(slug) {
   const c = bySlug(slug);
   if (!c) return home();
@@ -161,16 +207,15 @@ async function gift(slug) {
   view.querySelectorAll('.seg button').forEach(b => b.onclick = () => { range = b.dataset.r; haptic(); gift(slug); });
   $('#fav').onclick = () => { haptic('medium'); FAV = isFav ? FAV.filter(x => x !== c.s) : [...FAV, c.s]; saveFav(); toast(isFav ? t('removed') : t('added')); gift(slug); };
   $('#port').onclick = () => { haptic('medium'); PORT[c.s] = (PORT[c.s] || 0) + 1; savePort(); toast(`${t('added')}: ${c.n} ×${PORT[c.s]}`); };
-  $('#share').onclick = () => { const u = `https://t.me/share/url?url=${encodeURIComponent('https://t.me/tgmenubuilder_bot/Giftscout')}&text=${encodeURIComponent(`🎁 ${c.n} — ${t('from')} ${ton(c.f)} TON`)}`; try { tg.openTelegramLink(u); } catch { open(u); } };
+  $('#share').onclick = () => { const u = `https://t.me/share/url?url=${encodeURIComponent('https://t.me/tgmenubuilder_bot/Giftscout?startapp=' + c.s)}&text=${encodeURIComponent(`🎁 ${c.n} — ${t('from')} ${ton(c.f)} TON`)}`; try { tg.openTelegramLink(u); } catch { open(u); } };
   $('#buy').onclick = () => open(buyUrl(c));
   mainButton(`🛒 ${t('buy')} ${ton(c.f)} TON`, () => open(buyUrl(c)));
   window.scrollTo(0, 0);
   try {
-    const ms = await (await fetch(`data/models/${c.s}.json`)).json();
-    const total = ms.reduce((s, m) => s + m.c, 0) || 1;
-    const sorted = [...ms].sort((a, b) => a.c - b.c);
+    const sorted = await modelsOf(c);
+    const total = sorted.reduce((s, m) => s + m.c, 0) || 1;
     const box = $('#models');
-    if (box) box.innerHTML = sorted.map((m, i) => { const p = m.c / total * 100; return `<div class="model"><img loading="lazy" src="${IMG}/${c.s}/models/${shortName(m.n)}.png" alt=""><b>${rarity(p)} ${esc(m.n)}</b><small>${nf(m.c)} ${t('pcs')} · ${nf(p, p < 1 ? 2 : 1)}%</small></div>`; }).join('');
+    if (box) box.innerHTML = sorted.map((m, i) => { const p = m.c / total * 100; return `<a class="model" href="#/m/${c.s}/${i}"><img loading="lazy" src="${modelImg(c, m)}" ${fallback(c)} alt=""><b>${rarity(p)} ${esc(m.n)}</b><small>${nf(m.c)} ${t('pcs')} · ${nf(p, p < 1 ? 2 : 1)}%</small></a>`; }).join('');
   } catch { const box = $('#models'); if (box) box.innerHTML = '<span class="hint">—</span>'; }
 }
 
@@ -283,6 +328,8 @@ function route() {
   if (!D) return;
   const h = location.hash || '#/';
   if (h.startsWith('#/g/')) return gift(decodeURIComponent(h.slice(4)));
+  if (h.startsWith('#/m/')) { const [s, i] = h.slice(4).split('/'); return model(decodeURIComponent(s), Number(i) || 0); }
+  view.ontouchstart = view.ontouchend = null;
   ({ '#/fav': favs, '#/port': port, '#/wallet': wallet, '#/more': more, '#/calc': calc, '#/game': game, '#/shop': shop }[h] || home)();
 }
 
@@ -295,7 +342,8 @@ function route() {
   }
   view.innerHTML = `<div class="skeleton-grid">${'<div class="skel"></div>'.repeat(8)}</div>`;
   const code = (tg && tg.initDataUnsafe && tg.initDataUnsafe.user && tg.initDataUnsafe.user.language_code) || navigator.language || 'ru';
-  lang = (await store.get('lang')) || (/^uk/.test(code) ? 'uk' : /^(ru|be|kk)/.test(code) ? 'ru' : 'en');
+  const savedLang = await store.get('lang');
+  lang = savedLang || (/^uk/.test(code) ? 'uk' : /^(ru|be|kk)/.test(code) ? 'ru' : 'en');
   try { FAV = JSON.parse((await store.get('fav')) || '[]'); } catch { FAV = []; }
   try { PORT = JSON.parse((await store.get('port')) || '{}'); } catch { PORT = {}; }
   SCORE = Number(await store.get('score')) || 0;
@@ -305,6 +353,8 @@ function route() {
   const sp = tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param;
   if (sp && D && bySlug(sp)) location.hash = `#/g/${sp}`;
   route();
+  if (!savedLang) langSheet(); // первый запуск — сразу предлагаем язык
+  document.getElementById('langbtn').onclick = () => { haptic(); langSheet(); };
   window.addEventListener('hashchange', () => { haptic(); route(); });
   $('#refresh').onclick = async () => { const b = $('#refresh'); b.classList.add('spin'); await load(true); route(); setTimeout(() => b.classList.remove('spin'), 450); toast('✅'); };
   setInterval(async () => { await load(true); if (!location.hash.startsWith('#/g/') && !location.hash.startsWith('#/game') && !location.hash.startsWith('#/calc')) route(); }, 5 * 60e3);
