@@ -150,3 +150,23 @@ select { flex: none; font-size: 16px; }
 .mini small { color: var(--hint); display: block; font-size: 11px; }
 .mini b { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 a.model { color: inherit; display: block; } a.model:active { transform: scale(.96); }
+
+/* светлая тема */
+html.light { --bg: #f4f6fb; --bg2: #e9edf7; --card: #ffffff; --text: #0f172a; --hint: #64748b; --line: rgba(0,0,0,.08); --accent2: #d97706; }
+html.light .card .img, html.light .gift-hero { background: radial-gradient(circle at 50% 40%, rgba(47,182,255,.18), transparent 65%); }
+html.light .total { background: linear-gradient(135deg, #dbeafe, #ede9fe); }
+html.light .badge { background: rgba(255,255,255,.85); }
+html.light .card, html.light .panel, html.light .item, html.light .stat { box-shadow: 0 2px 10px rgba(15,23,42,.06); }
+/* большой график */
+.big-chart { position: relative; padding-top: 44px; touch-action: none; }
+.tip { position: absolute; top: 12px; left: 14px; right: 14px; font-size: 15px; }
+/* сравнение */
+.cmp-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
+.cmp-col { background: var(--card); border-radius: 18px; padding: 10px; text-align: center; }
+.cmp-col img { width: 80%; aspect-ratio: 1; object-fit: contain; }
+.cmp-col b { display: block; font-size: 14px; }
+.vs { font-weight: 900; font-size: 20px; color: var(--accent2); }
+.cmp-row { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--line); align-items: center; }
+.cmp-row:last-child { border-bottom: 0; }
+.cmp-row span:first-child { text-align: left; } .cmp-row span:last-child { text-align: right; }
+.cmp-row small { color: var(--hint); text-align: center; }
