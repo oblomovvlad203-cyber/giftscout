@@ -455,13 +455,15 @@ function more() {
     <a href="#/calc"><span>🧮</span><b>${t('more_calc')}</b><small>${t('more_calc_s')}</small></a>
     <a href="#/game"><span>🎯</span><b>${t('more_game')}</b><small>${t('more_game_s')}</small></a>
     <a href="#/shop"><span>🎁</span><b>${t('more_shop')}</b><small>${t('more_shop_s')}</small></a>
-    <button id="bot"><span>🤖</span><b>${t('more_bot')}</b><small>${t('more_bot_s')}</small></button></div>
+    <button id="bot"><span>🤖</span><b>${t('more_bot')}</b><small>${t('more_bot_s')}</small></button>
+    <button id="chan"><span>📣</span><b>@giftscout_news</b><small>${lang === 'en' ? 'our channel' : lang === 'uk' ? 'наш канал' : 'наш канал'}</small></button></div>
     <div class="panel"><h3>🎨 ${t('theme')}</h3><div class="langs">${[['auto', t('th_auto')], ['dark', '🌙 ' + t('th_dark')], ['light', '☀️ ' + t('th_light')]].map(([k, s]) => `<button data-th="${k}" class="${theme === k ? 'on' : ''}">${s}</button>`).join('')}</div></div>
     <button class="btn big" id="lb">${t('lb_bot')}</button>
     <div class="panel"><h3>🌍 ${t('more_lang')}</h3><div class="langs">${['ru', 'uk', 'en'].map(l => `<button data-l="${l}" class="${lang === l ? 'on' : ''}">${{ ru: '🇷🇺 RU', uk: '🇺🇦 UA', en: '🇬🇧 EN' }[l]}</button>`).join('')}</div></div>`;
   view.querySelectorAll('[data-th]').forEach(b => b.onclick = () => { theme = b.dataset.th; store.set('theme', theme); applyTheme(); haptic(); more(); });
   $('#lb').onclick = () => { try { tg.openTelegramLink('https://t.me/tgmenubuilder_bot?start=glb'); } catch { open('https://t.me/tgmenubuilder_bot?start=glb'); } };
   view.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { lang = b.dataset.l; store.set('lang', lang); applyLang(); haptic(); more(); });
+  $('#chan').onclick = () => { try { tg.openTelegramLink('https://t.me/giftscout_news'); } catch { open('https://t.me/giftscout_news'); } };
   $('#bot').onclick = () => { try { tg.openTelegramLink('https://t.me/tgmenubuilder_bot'); } catch { open('https://t.me/tgmenubuilder_bot'); } };
 }
 function calc() {
