@@ -21,7 +21,7 @@ const T = {
     more_lang: 'Язык', more_lang_s: 'RU · UA · EN', more_bot: 'Открыть бота', more_bot_s: 'уведомления, трейды', game_q: 'Сколько стоит самый дешёвый', score: 'Очки', next: 'Дальше ▶',
     right: '✅ Правильно!', wrong: '❌ Нет, правильно', added: 'Добавлено', removed: 'Убрано', copied: 'Готово', shop_title: '🎁 Магазин Telegram', limited: 'осталось',
     info: 'Только информация — не совет, что покупать.', d24: '24 ч', d7: '7 дней', nodata: 'мало данных для графика',
-    rarity: 'Редкость', total_of: 'Всего таких', of: 'из', buy_model: 'Купить эту модель', gift_from: 'Подарок от', choose_lang: 'Выбери язык', leader: '🚀 Лидер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 К подарку', full_chart: '🔍 На весь экран', alert: '🔔 Уведомить', compare: '⚔️ Сравнить', alert_title: '🔔 Уведомить о цене', alert_text: 'Бот напишет тебе в Telegram, когда цена дойдёт до нужной.', below: 'Дешевле, чем', above: 'Дороже, чем', alert_btn: '🔔 Включить в боте', cmp_title: '⚔️ Сравнение', cmp_pick: 'Выбери второй подарок', pricier: 'дороже в', times: 'раза', models_n: 'Разновидностей', rarest: 'Самая редкая', lb_bot: '🏆 Рейтинг игроков в боте', best: 'Рекорд', theme: 'Тема', th_auto: 'Как в Telegram', th_dark: 'Тёмная', th_light: 'Светлая' , rare_hint: 'Редкие модели обычно дороже — точная цена по кнопке «Купить».' },
+    rarity: 'Редкость', total_of: 'Всего таких', of: 'из', buy_model: 'Купить эту модель', gift_from: 'Подарок от', choose_lang: 'Выбери язык', leader: '🚀 Лидер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 К подарку', next_upd: 'обновление через', filter: '⚙️ Фильтр', price_from: 'Цена от', price_to: 'до', sort: 'Сортировка', s_name: 'По названию', s_up: 'Цена ↑', s_down: 'Цена ↓', s_d24: 'Рост за 24 ч', s_w: 'Рост за неделю', reset: 'Сбросить', news: '📣 Новости', all_news: 'Все новости', profile: '👤 Профиль', have: '✅ У меня есть', have_not: '➕ У меня есть', collection: '🗂 Коллекция', collected: 'собрано', achievements: '🏅 Достижения', ach_locked: 'ещё не получено', favs_n: 'в избранном', port_v: 'портфель' , full_chart: '🔍 На весь экран', alert: '🔔 Уведомить', compare: '⚔️ Сравнить', alert_title: '🔔 Уведомить о цене', alert_text: 'Бот напишет тебе в Telegram, когда цена дойдёт до нужной.', below: 'Дешевле, чем', above: 'Дороже, чем', alert_btn: '🔔 Включить в боте', cmp_title: '⚔️ Сравнение', cmp_pick: 'Выбери второй подарок', pricier: 'дороже в', times: 'раза', models_n: 'Разновидностей', rarest: 'Самая редкая', lb_bot: '🏆 Рейтинг игроков в боте', best: 'Рекорд', theme: 'Тема', th_auto: 'Как в Telegram', th_dark: 'Тёмная', th_light: 'Светлая' , rare_hint: 'Редкие модели обычно дороже — точная цена по кнопке «Купить».' },
   uk: { nav_home: 'Вітрина', nav_fav: 'Обране', nav_port: 'Портфель', nav_wallet: 'Гаманець', nav_more: 'Ще',
     search: 'Знайти подарунок…', all: 'Усі', up: '📈 Ростуть', down: '📉 Падають', top: '🏆 Дорогі', cheap: '🪙 Дешеві', favs: '⭐ Обране',
     cols: 'колекцій', rising: 'ростуть', falling: 'падають', from: 'від', buy: 'Купити від', fav_add: '⭐ В обране', fav_del: '💔 Прибрати',
@@ -34,7 +34,7 @@ const T = {
     more_lang: 'Мова', more_lang_s: 'RU · UA · EN', more_bot: 'Відкрити бота', more_bot_s: 'сповіщення, трейди', game_q: 'Скільки коштує найдешевший', score: 'Очки', next: 'Далі ▶',
     right: '✅ Правильно!', wrong: '❌ Ні, правильно', added: 'Додано', removed: 'Прибрано', copied: 'Готово', shop_title: '🎁 Магазин Telegram', limited: 'залишилось',
     info: 'Лише інформація — не порада, що купувати.', d24: '24 г', d7: '7 днів', nodata: 'мало даних для графіка',
-    rarity: 'Рідкість', total_of: 'Усього таких', of: 'з', buy_model: 'Купити цю модель', gift_from: 'Подарунок від', choose_lang: 'Обери мову', leader: '🚀 Лідер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 До подарунка', full_chart: '🔍 На весь екран', alert: '🔔 Сповістити', compare: '⚔️ Порівняти', alert_title: '🔔 Сповіщення про ціну', alert_text: 'Бот напише тобі в Telegram, коли ціна дійде до потрібної.', below: 'Дешевше, ніж', above: 'Дорожче, ніж', alert_btn: '🔔 Увімкнути в боті', cmp_title: '⚔️ Порівняння', cmp_pick: 'Обери другий подарунок', pricier: 'дорожчий у', times: 'рази', models_n: 'Різновидів', rarest: 'Найрідкісніша', lb_bot: '🏆 Рейтинг гравців у боті', best: 'Рекорд', theme: 'Тема', th_auto: 'Як у Telegram', th_dark: 'Темна', th_light: 'Світла' , rare_hint: 'Рідкісні моделі зазвичай дорожчі — точна ціна за кнопкою «Купити».' },
+    rarity: 'Рідкість', total_of: 'Усього таких', of: 'з', buy_model: 'Купити цю модель', gift_from: 'Подарунок від', choose_lang: 'Обери мову', leader: '🚀 Лідер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 До подарунка', next_upd: 'оновлення через', filter: '⚙️ Фільтр', price_from: 'Ціна від', price_to: 'до', sort: 'Сортування', s_name: 'За назвою', s_up: 'Ціна ↑', s_down: 'Ціна ↓', s_d24: 'Ріст за 24 г', s_w: 'Ріст за тиждень', reset: 'Скинути', news: '📣 Новини', all_news: 'Усі новини', profile: '👤 Профіль', have: '✅ У мене є', have_not: '➕ У мене є', collection: '🗂 Колекція', collected: 'зібрано', achievements: '🏅 Досягнення', ach_locked: 'ще не отримано', favs_n: 'в обраному', port_v: 'портфель' , full_chart: '🔍 На весь екран', alert: '🔔 Сповістити', compare: '⚔️ Порівняти', alert_title: '🔔 Сповіщення про ціну', alert_text: 'Бот напише тобі в Telegram, коли ціна дійде до потрібної.', below: 'Дешевше, ніж', above: 'Дорожче, ніж', alert_btn: '🔔 Увімкнути в боті', cmp_title: '⚔️ Порівняння', cmp_pick: 'Обери другий подарунок', pricier: 'дорожчий у', times: 'рази', models_n: 'Різновидів', rarest: 'Найрідкісніша', lb_bot: '🏆 Рейтинг гравців у боті', best: 'Рекорд', theme: 'Тема', th_auto: 'Як у Telegram', th_dark: 'Темна', th_light: 'Світла' , rare_hint: 'Рідкісні моделі зазвичай дорожчі — точна ціна за кнопкою «Купити».' },
   en: { nav_home: 'Showcase', nav_fav: 'Favorites', nav_port: 'Portfolio', nav_wallet: 'Wallet', nav_more: 'More',
     search: 'Find a gift…', all: 'All', up: '📈 Rising', down: '📉 Falling', top: '🏆 Expensive', cheap: '🪙 Cheap', favs: '⭐ Favorites',
     cols: 'collections', rising: 'rising', falling: 'falling', from: 'from', buy: 'Buy from', fav_add: '⭐ Favorite', fav_del: '💔 Remove',
@@ -47,7 +47,7 @@ const T = {
     more_lang: 'Language', more_lang_s: 'RU · UA · EN', more_bot: 'Open the bot', more_bot_s: 'alerts, trades', game_q: 'How much is the cheapest', score: 'Score', next: 'Next ▶',
     right: '✅ Correct!', wrong: '❌ No, it’s', added: 'Added', removed: 'Removed', copied: 'Done', shop_title: '🎁 Telegram store', limited: 'left',
     info: 'Info only — not advice on what to buy.', d24: '24 h', d7: '7 days', nodata: 'not enough data for a chart',
-    rarity: 'Rarity', total_of: 'Total of these', of: 'of', buy_model: 'Buy this model', gift_from: 'Gift from', choose_lang: 'Choose language', leader: '🚀 Top of the day', outsider: '🧊 Worst of the day', back_gift: '🎁 To gift', full_chart: '🔍 Fullscreen', alert: '🔔 Alert me', compare: '⚔️ Compare', alert_title: '🔔 Price alert', alert_text: 'The bot will message you in Telegram when the price gets there.', below: 'Cheaper than', above: 'Pricier than', alert_btn: '🔔 Turn on in the bot', cmp_title: '⚔️ Comparison', cmp_pick: 'Pick the second gift', pricier: 'pricier by', times: 'x', models_n: 'Variants', rarest: 'Rarest', lb_bot: '🏆 Player leaderboard in the bot', best: 'Best', theme: 'Theme', th_auto: 'Like Telegram', th_dark: 'Dark', th_light: 'Light' , rare_hint: 'Rare models are usually pricier — see the exact price via «Buy».' },
+    rarity: 'Rarity', total_of: 'Total of these', of: 'of', buy_model: 'Buy this model', gift_from: 'Gift from', choose_lang: 'Choose language', leader: '🚀 Top of the day', outsider: '🧊 Worst of the day', back_gift: '🎁 To gift', next_upd: 'next update in', filter: '⚙️ Filter', price_from: 'Price from', price_to: 'to', sort: 'Sort', s_name: 'By name', s_up: 'Price ↑', s_down: 'Price ↓', s_d24: 'Change 24 h', s_w: 'Change week', reset: 'Reset', news: '📣 News', all_news: 'All news', profile: '👤 Profile', have: '✅ I have it', have_not: '➕ I have it', collection: '🗂 Collection', collected: 'collected', achievements: '🏅 Achievements', ach_locked: 'not yet', favs_n: 'favorites', port_v: 'portfolio' , full_chart: '🔍 Fullscreen', alert: '🔔 Alert me', compare: '⚔️ Compare', alert_title: '🔔 Price alert', alert_text: 'The bot will message you in Telegram when the price gets there.', below: 'Cheaper than', above: 'Pricier than', alert_btn: '🔔 Turn on in the bot', cmp_title: '⚔️ Comparison', cmp_pick: 'Pick the second gift', pricier: 'pricier by', times: 'x', models_n: 'Variants', rarest: 'Rarest', lb_bot: '🏆 Player leaderboard in the bot', best: 'Best', theme: 'Theme', th_auto: 'Like Telegram', th_dark: 'Dark', th_light: 'Light' , rare_hint: 'Rare models are usually pricier — see the exact price via «Buy».' },
 };
 let lang = 'ru';
 const t = k => (T[lang] && T[lang][k]) || T.ru[k] || k;
@@ -57,7 +57,10 @@ const store = {
   get(k) { return new Promise(res => { try { if (tg && tg.CloudStorage && tg.isVersionAtLeast && tg.isVersionAtLeast('6.9')) tg.CloudStorage.getItem(k, (e, v) => res(e ? localStorage.getItem(k) : v || localStorage.getItem(k))); else res(localStorage.getItem(k)); } catch { res(localStorage.getItem(k)); } }); },
   set(k, v) { localStorage.setItem(k, v); try { if (tg && tg.CloudStorage && tg.isVersionAtLeast && tg.isVersionAtLeast('6.9')) tg.CloudStorage.setItem(k, v); } catch {} },
 };
-let FAV = [], PORT = {}, SCORE = 0;
+let FAV = [], PORT = {}, SCORE = 0, HAVE = [], FLAGS = {};
+const saveHave = () => store.set('have', JSON.stringify(HAVE));
+const flag = k => { if (!FLAGS[k]) { FLAGS[k] = 1; store.set('flags', JSON.stringify(FLAGS)); } };
+let F = { min: '', max: '', sort: 'name', open: false };
 const saveFav = () => store.set('fav', JSON.stringify(FAV));
 const savePort = () => store.set('port', JSON.stringify(PORT));
 
@@ -133,19 +136,94 @@ function home() {
   else if (tab === 'cheap') list.sort((a, b) => a.f - b.f);
   else if (tab === 'fav') list = list.filter(c => FAV.includes(c.s));
   else list.sort((a, b) => a.n.localeCompare(b.n));
+  // фильтр: цена от/до и сортировка
+  if (F.min !== '') list = list.filter(c => c.f >= Number(F.min));
+  if (F.max !== '') list = list.filter(c => c.f <= Number(F.max));
+  const SORTS = { up: (a, b) => a.f - b.f, down: (a, b) => b.f - a.f, d24: (a, b) => (b.d ?? -1e9) - (a.d ?? -1e9), w: (a, b) => (b.w ?? -1e9) - (a.w ?? -1e9) };
+  if (SORTS[F.sort]) list.sort(SORTS[F.sort]);
+  const news = (D.news || []).slice(-1)[0];
   const up = D.cols.filter(c => c.d > 0).length, down = D.cols.filter(c => c.d < 0).length;
   view.innerHTML = `
     <div class="hero"><div class="stat"><b>${D.cols.length}</b><span>${t('cols')}</span></div>
       <div class="stat"><b class="up">${up}</b><span>${t('rising')}</span></div><div class="stat"><b class="down">${down}</b><span>${t('falling')}</span></div></div>
     ${(() => { const w = D.cols.filter(c => c.d); const b = [...w].sort((x, y) => y.d - x.d)[0], o = [...w].sort((x, y) => x.d - y.d)[0];
       return b && o && b.d > 0 && o.d < 0 ? `<div class="duo"><a href="#/g/${b.s}" class="mini"><img src="${img(b)}" alt=""><div><small>${t('leader')}</small><b>${esc(b.n)}</b>${chg(b.d)}</div></a><a href="#/g/${o.s}" class="mini"><img src="${img(o)}" alt=""><div><small>${t('outsider')}</small><b>${esc(o.n)}</b>${chg(o.d)}</div></a></div>` : ''; })()}
-    <label class="search">🔍<input id="q" placeholder="${t('search')}" value="${esc(query)}"></label>
+    ${news ? `<a class="news-card" href="#/news"><b>${t('news')}</b><span>${esc(news.t.length > 120 ? news.t.slice(0, 120) + '…' : news.t)}</span></a>` : ''}
+    <div class="timer">⏱ ${t('next_upd')} <b id="tmr">—</b></div>
+    <div class="search-row"><label class="search">🔍<input id="q" placeholder="${t('search')}" value="${esc(query)}"></label><button class="icon-btn ${F.open || F.min || F.max || F.sort !== 'name' ? 'on' : ''}" id="fbtn">⚙️</button></div>
+    ${F.open ? `<div class="panel filter"><div class="calc-in"><input id="fmin" type="number" inputmode="decimal" placeholder="${t('price_from')} TON" value="${F.min}"><input id="fmax" type="number" inputmode="decimal" placeholder="${t('price_to')} TON" value="${F.max}"></div>
+      <div class="chips" style="margin-top:8px">${[['name', 's_name'], ['up', 's_up'], ['down', 's_down'], ['d24', 's_d24'], ['w', 's_w']].map(([k, l]) => `<button class="chip ${F.sort === k ? 'on' : ''}" data-sort="${k}">${t(l)}</button>`).join('')}</div>
+      <button class="btn" id="freset" style="width:100%">${t('reset')}</button></div>` : ''}
     <div class="chips">${['all', 'up', 'down', 'top', 'cheap', 'fav'].map(k => `<button class="chip ${tab === k ? 'on' : ''}" data-tab="${k}">${t(k === 'fav' ? 'favs' : k)}</button>`).join('')}</div>
     <div class="grid">${list.map(card).join('') || `<div class="empty"><div>🔍</div>${t('no_fav')}</div>`}</div>
     <p class="hint" style="text-align:center;margin-top:14px">${t('updated')} ${new Date(D.updated * 1000).toLocaleTimeString(lang === 'en' ? 'en-US' : 'ru-RU', { hour: '2-digit', minute: '2-digit' })} · Fragment</p>`;
   const q = $('#q');
   q.oninput = () => { query = q.value; const pos = q.selectionStart; home(); const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos); };
-  view.querySelectorAll('.chip').forEach(b => b.onclick = () => { tab = b.dataset.tab; haptic(); home(); });
+  view.querySelectorAll('.chip[data-tab]').forEach(b => b.onclick = () => { tab = b.dataset.tab; haptic(); home(); });
+  $('#fbtn').onclick = () => { F.open = !F.open; haptic(); home(); };
+  if (F.open) {
+    const upd = () => { F.min = $('#fmin').value; F.max = $('#fmax').value; clearTimeout(upd.t); upd.t = setTimeout(() => { const el = document.activeElement && document.activeElement.id; home(); if (el) { const n = $('#' + el); n && n.focus(); } }, 500); };
+    $('#fmin').oninput = upd; $('#fmax').oninput = upd;
+    view.querySelectorAll('[data-sort]').forEach(b => b.onclick = () => { F.sort = b.dataset.sort; haptic(); home(); });
+    $('#freset').onclick = () => { F = { min: '', max: '', sort: 'name', open: true }; home(); };
+  }
+  tickTimer();
+}
+
+// ---------- ⏱ таймер до обновления цен (обновление каждые 5 минут: :00, :05, :10…) ----------
+function tickTimer() {
+  clearInterval(tickTimer.i);
+  const draw = () => {
+    const el = document.getElementById('tmr'); if (!el) return clearInterval(tickTimer.i);
+    const next = Math.ceil((Date.now() + 1000) / 300000) * 300000 + 60000; // + ~1 мин на сбор цен
+    const s = Math.max(0, Math.round((next - Date.now()) / 1000));
+    el.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  };
+  draw(); tickTimer.i = setInterval(draw, 1000);
+}
+
+// ---------- 📣 новости ----------
+function newsList() {
+  setTab('home'); backButton(true); mainButton(null);
+  const list = (D.news || []).slice().reverse();
+  view.innerHTML = `<h2>${t('news')}</h2>` + (list.length ? `<div class="list">${list.map(n => `<div class="panel" style="margin-top:0"><div class="hint">${new Date(n.at * 1000).toLocaleString(lang === 'en' ? 'en-US' : 'ru-RU', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</div><div style="white-space:pre-wrap;margin-top:4px">${esc(n.t)}</div></div>`).join('')}</div>` : '<div class="empty"><div>📣</div>—</div>');
+}
+
+// ---------- 👤 профиль, 🗂 коллекция, 🏅 достижения ----------
+function achievements() {
+  const portN = Object.keys(PORT).length, portV = Object.entries(PORT).reduce((s, [k, q]) => s + ((bySlug(k) || {}).f || 0) * q, 0);
+  return [
+    ['🎯', { ru: 'Первая угадайка', uk: 'Перша вгадайка', en: 'First guess' }, SCORE >= 10],
+    ['🏹', { ru: 'Снайпер · 100 очков', uk: 'Снайпер · 100 очок', en: 'Sniper · 100 pts' }, SCORE >= 100],
+    ['🧠', { ru: 'Знаток · 500 очков', uk: 'Знавець · 500 очок', en: 'Expert · 500 pts' }, SCORE >= 500],
+    ['⭐', { ru: '5 в избранном', uk: '5 в обраному', en: '5 favorites' }, FAV.length >= 5],
+    ['💼', { ru: 'Инвестор · 3 в портфеле', uk: 'Інвестор · 3 у портфелі', en: 'Investor · 3 in portfolio' }, portN >= 3],
+    ['💰', { ru: 'Портфель ≥ 1000 TON', uk: 'Портфель ≥ 1000 TON', en: 'Portfolio ≥ 1000 TON' }, portV >= 1000],
+    ['🗂', { ru: 'Собрал 10 коллекций', uk: 'Зібрав 10 колекцій', en: '10 collections' }, HAVE.length >= 10],
+    ['👑', { ru: 'Собрал 50 коллекций', uk: 'Зібрав 50 колекцій', en: '50 collections' }, HAVE.length >= 50],
+    ['👛', { ru: 'Подключил кошелёк', uk: 'Підключив гаманець', en: 'Wallet connected' }, !!FLAGS.wallet],
+    ['⚔️', { ru: 'Сравнил подарки', uk: 'Порівняв подарунки', en: 'Compared gifts' }, !!FLAGS.cmp],
+    ['📈', { ru: 'Изучил график', uk: 'Вивчив графік', en: 'Studied a chart' }, !!FLAGS.chart],
+    ['🔔', { ru: 'Поставил уведомление', uk: 'Поставив сповіщення', en: 'Set an alert' }, !!FLAGS.alert],
+  ];
+}
+function profile() {
+  setTab('more'); backButton(true); mainButton(null);
+  const u = (tg && tg.initDataUnsafe && tg.initDataUnsafe.user) || {};
+  const portV = Object.entries(PORT).reduce((s, [k, q]) => s + ((bySlug(k) || {}).f || 0) * q, 0);
+  const ach = achievements(), got = ach.filter(x => x[2]).length;
+  const pct = Math.round(HAVE.length / D.cols.length * 100);
+  view.innerHTML = `<div class="profile"><div class="ava">${u.photo_url ? `<img src="${u.photo_url}" alt="">` : '👤'}</div><h2 style="margin:6px 0 0">${esc(u.first_name || 'Giftscout')}</h2>${u.username ? `<div class="hint">@${esc(u.username)}</div>` : ''}</div>
+    <div class="hero" style="margin-top:12px"><div class="stat"><b>${SCORE}</b><span>${t('score')}</span></div><div class="stat"><b>${FAV.length}</b><span>${t('favs_n')}</span></div><div class="stat"><b>${ton(portV)}</b><span>${t('port_v')}</span></div></div>
+    <a class="panel" style="display:block" href="#/coll"><h3>${t('collection')}<span class="hint">${HAVE.length}/${D.cols.length}</span></h3><div class="bar"><i style="width:${pct}%"></i></div><div class="hint" style="margin-top:6px">${pct}% ${t('collected')}</div></a>
+    <div class="panel"><h3>${t('achievements')}<span class="hint">${got}/${ach.length}</span></h3><div class="ach">${ach.map(([e, n, ok]) => `<div class="${ok ? 'ok' : ''}"><span>${e}</span><small>${n[lang] || n.ru}</small></div>`).join('')}</div></div>`;
+}
+function collection() {
+  setTab('more'); backButton(true); mainButton(null);
+  const list = [...D.cols].sort((a, b) => (HAVE.includes(b.s) - HAVE.includes(a.s)) || a.n.localeCompare(b.n));
+  view.innerHTML = `<h2>${t('collection')} <span class="hint">${HAVE.length}/${D.cols.length}</span></h2><div class="bar" style="margin-bottom:12px"><i style="width:${Math.round(HAVE.length / D.cols.length * 100)}%"></i></div>
+    <div class="grid coll">${list.map(c => `<button class="card ${HAVE.includes(c.s) ? 'have' : ''}" data-s="${c.s}"><div class="img"><img loading="lazy" src="${img(c)}" alt=""></div><div class="body"><div class="name">${HAVE.includes(c.s) ? '✅ ' : ''}${esc(c.n)}</div></div></button>`).join('')}</div>`;
+  view.querySelectorAll('.coll .card').forEach(b => b.onclick = () => { const s = b.dataset.s; HAVE = HAVE.includes(s) ? HAVE.filter(x => x !== s) : [...HAVE, s]; saveHave(); haptic(); collection(); });
 }
 
 // ---------- 🎁 экран подарка ----------
@@ -208,6 +286,7 @@ async function gift(slug) {
       <div id="chart">${chartSvg(range === '24h' ? c.h : c.h7)}</div></div>
     <div class="row-btns"><a class="btn" href="#/chart/${c.s}">${t('full_chart')}</a><a class="btn" href="#/alert/${c.s}">${t('alert')}</a><a class="btn" href="#/cmp/${c.s}">${t('compare')}</a></div>
     <div class="row-btns"><button class="btn" id="fav">${isFav ? t('fav_del') : t('fav_add')}</button><button class="btn" id="port">${t('to_port')}</button><button class="btn" id="share">${t('share')}</button></div>
+    <button class="btn big" id="have" style="margin-top:8px">${HAVE.includes(c.s) ? t('have') : t('have_not')}</button>
     <div class="panel"><h3>${t('variants')}<span class="hint">${c.m || ''}</span></h3><div class="carousel" id="models"><span class="hint">${t('loading')}</span></div><div class="r-legend">${t('rare_legend')}</div></div>
     <button class="btn primary big" id="buy">🛒 ${t('buy')} ${ton(c.f)} TON</button>
     <p class="hint" style="text-align:center">${t('info')}</p>`;
@@ -216,6 +295,7 @@ async function gift(slug) {
   $('#port').onclick = () => { haptic('medium'); PORT[c.s] = (PORT[c.s] || 0) + 1; savePort(); toast(`${t('added')}: ${c.n} ×${PORT[c.s]}`); };
   $('#share').onclick = () => { const u = `https://t.me/share/url?url=${encodeURIComponent('https://t.me/tgmenubuilder_bot/Giftscout?startapp=' + c.s)}&text=${encodeURIComponent(`🎁 ${c.n} — ${t('from')} ${ton(c.f)} TON`)}`; try { tg.openTelegramLink(u); } catch { open(u); } };
   $('#buy').onclick = () => open(buyUrl(c));
+  $('#have').onclick = () => { HAVE = HAVE.includes(c.s) ? HAVE.filter(x => x !== c.s) : [...HAVE, c.s]; saveHave(); haptic('medium'); $('#have').textContent = HAVE.includes(c.s) ? t('have') : t('have_not'); };
   mainButton(`🛒 ${t('buy')} ${ton(c.f)} TON`, () => open(buyUrl(c)));
   window.scrollTo(0, 0);
   try {
@@ -229,6 +309,7 @@ async function gift(slug) {
 // ---------- 📈 график на весь экран: ведёшь пальцем — видишь цену ----------
 async function bigChart(slug) {
   const c = bySlug(slug); if (!c) return home();
+  flag('chart');
   setTab('home'); backButton(true); mainButton(null);
   const pts = (range === '24h' ? c.h : c.h7) || [];
   view.innerHTML = `<h2>📈 ${esc(c.n)}</h2>
@@ -276,6 +357,7 @@ function alertView(slug) {
   view.querySelectorAll('.chip').forEach(b => b.onclick = () => { const p = Number(b.dataset.p); $('#ap').value = Math.round(c.f * (1 + p / 100)); dir = p < 0 ? 'b' : 'a'; view.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x.dataset.d === dir)); haptic(); });
   $('#go').onclick = () => {
     const price = Math.max(0, Number($('#ap').value) || 0);
+    flag('alert');
     const u = `https://t.me/tgmenubuilder_bot?start=t_${c.s}_${dir}_${Math.round(price * 100)}`;
     try { tg.HapticFeedback.notificationOccurred('success'); tg.openTelegramLink(u); } catch { open(u); }
   };
@@ -292,6 +374,7 @@ async function compareView(slug, other) {
     $('#cq').oninput = e => draw(e.target.value); draw('');
     return;
   }
+  flag('cmp');
   const [ma, mb] = await Promise.all([modelsOf(A1).catch(() => []), modelsOf(B1).catch(() => [])]);
   const ratio = Math.max(A1.f, B1.f) / Math.min(A1.f, B1.f);
   const win = (x, y) => x > y ? ' 🏆' : '';
@@ -344,6 +427,7 @@ async function showWallet() {
   if (!box) return;
   if (!acc) { box.innerHTML = ''; return; }
   box.innerHTML = `<p class="hint">${t('loading')}</p>`;
+  flag('wallet');
   try {
     const a = encodeURIComponent(acc.address);
     const info = await (await fetch(`https://tonapi.io/v2/accounts/${a}`)).json();
@@ -366,6 +450,8 @@ async function showWallet() {
 function more() {
   setTab('more'); backButton(false); mainButton(null);
   view.innerHTML = `<h2>☰ ${t('nav_more')}</h2><div class="menu">
+    <a href="#/me"><span>👤</span><b>${t('profile').slice(3)}</b><small>${t('achievements').slice(3)}</small></a>
+    <a href="#/coll"><span>🗂</span><b>${t('collection').slice(3)}</b><small>${HAVE.length}/${D.cols.length}</small></a>
     <a href="#/calc"><span>🧮</span><b>${t('more_calc')}</b><small>${t('more_calc_s')}</small></a>
     <a href="#/game"><span>🎯</span><b>${t('more_game')}</b><small>${t('more_game_s')}</small></a>
     <a href="#/shop"><span>🎁</span><b>${t('more_shop')}</b><small>${t('more_shop_s')}</small></a>
@@ -418,6 +504,9 @@ function route() {
   if (!D) return;
   const h = location.hash || '#/';
   if (h.startsWith('#/g/')) return gift(decodeURIComponent(h.slice(4)));
+  if (h === '#/news') return newsList();
+  if (h === '#/me') return profile();
+  if (h === '#/coll') return collection();
   if (h.startsWith('#/chart/')) return bigChart(decodeURIComponent(h.slice(8)));
   if (h.startsWith('#/alert/')) return alertView(decodeURIComponent(h.slice(8)));
   if (h.startsWith('#/cmp/')) { const [x, y] = h.slice(6).split('/'); return compareView(decodeURIComponent(x), y && decodeURIComponent(y)); }
@@ -440,6 +529,8 @@ function route() {
   try { FAV = JSON.parse((await store.get('fav')) || '[]'); } catch { FAV = []; }
   try { PORT = JSON.parse((await store.get('port')) || '{}'); } catch { PORT = {}; }
   SCORE = Number(await store.get('score')) || 0;
+  try { HAVE = JSON.parse((await store.get('have')) || '[]'); } catch { HAVE = []; }
+  try { FLAGS = JSON.parse((await store.get('flags')) || '{}'); } catch { FLAGS = {}; }
   theme = (await store.get('theme')) || 'auto';
   applyTheme();
   try { tg.onEvent('themeChanged', applyTheme); } catch {}
@@ -451,6 +542,8 @@ function route() {
   route();
   if (!savedLang) langSheet(); // первый запуск — сразу предлагаем язык
   document.getElementById('langbtn').onclick = () => { haptic(); langSheet(); };
+  document.getElementById('mebtn').onclick = () => { haptic(); location.hash = '#/me'; };
+  try { const ph = tg.initDataUnsafe.user.photo_url; if (ph) document.getElementById('mebtn').innerHTML = `<img src="${ph}" alt="">`; } catch {}
   window.addEventListener('hashchange', () => { haptic(); route(); });
   $('#refresh').onclick = async () => { const b = $('#refresh'); b.classList.add('spin'); await load(true); route(); setTimeout(() => b.classList.remove('spin'), 450); toast('✅'); };
   setInterval(async () => { await load(true); if (!location.hash.startsWith('#/g/') && !location.hash.startsWith('#/game') && !location.hash.startsWith('#/calc')) route(); }, 5 * 60e3);
