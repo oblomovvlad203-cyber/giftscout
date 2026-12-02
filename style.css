@@ -170,3 +170,25 @@ html.light .card, html.light .panel, html.light .item, html.light .stat { box-sh
 .cmp-row:last-child { border-bottom: 0; }
 .cmp-row span:first-child { text-align: left; } .cmp-row span:last-child { text-align: right; }
 .cmp-row small { color: var(--hint); text-align: center; }
+
+/* новости, таймер, фильтр */
+.news-card { display: block; background: linear-gradient(135deg, rgba(47,182,255,.22), rgba(255,209,102,.18)); border: 1px solid rgba(47,182,255,.35); border-radius: 16px; padding: 10px 12px; margin-bottom: 10px; }
+.news-card b { display: block; font-size: 13px; } .news-card span { font-size: 14px; }
+.timer { color: var(--hint); font-size: 12px; text-align: right; margin: -4px 2px 6px; }
+.timer b { color: var(--accent); font-variant-numeric: tabular-nums; }
+.search-row { display: flex; gap: 8px; } .search-row .search { flex: 1; } .search-row .icon-btn { height: 46px; width: 46px; }
+.icon-btn.on { background: var(--accent); color: #fff; }
+.filter { margin-top: 0; margin-bottom: 10px; } .filter input { font-size: 16px; }
+/* профиль */
+.icon-btn.me { overflow: hidden; padding: 0; } .icon-btn.me img { width: 100%; height: 100%; object-fit: cover; }
+.profile { text-align: center; } .ava { width: 84px; height: 84px; border-radius: 50%; margin: 0 auto; background: linear-gradient(135deg, #3b2a8f, #2fb6ff); display: grid; place-items: center; font-size: 40px; overflow: hidden; }
+.ava img { width: 100%; height: 100%; object-fit: cover; }
+.bar { height: 10px; background: var(--bg2); border-radius: 99px; overflow: hidden; } .bar i { display: block; height: 100%; background: linear-gradient(90deg, #2fb6ff, #22c55e); border-radius: 99px; }
+.ach { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.ach div { background: var(--bg2); border-radius: 14px; padding: 10px 6px; text-align: center; opacity: .4; filter: grayscale(1); }
+.ach div.ok { opacity: 1; filter: none; background: linear-gradient(135deg, rgba(255,209,102,.25), rgba(47,182,255,.2)); }
+.ach span { font-size: 26px; display: block; } .ach small { font-size: 11px; }
+.coll .card { text-align: left; padding: 0; } .coll .card:not(.have) .img img { filter: grayscale(1); opacity: .45; }
+.coll .card.have { outline: 2px solid var(--up); }
+
+.brand { min-width: 0; } .brand > div { min-width: 0; } .brand small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 48vw; }
