@@ -21,7 +21,7 @@ const T = {
     more_lang: 'Язык', more_lang_s: 'RU · UA · EN', more_bot: 'Открыть бота', more_bot_s: 'уведомления, трейды', game_q: 'Сколько стоит самый дешёвый', score: 'Очки', next: 'Дальше ▶',
     right: '✅ Правильно!', wrong: '❌ Нет, правильно', added: 'Добавлено', removed: 'Убрано', copied: 'Готово', shop_title: '🎁 Магазин Telegram', limited: 'осталось',
     info: 'Только информация — не совет, что покупать.', d24: '24 ч', d7: '7 дней', nodata: 'мало данных для графика',
-    rarity: 'Редкость', total_of: 'Всего таких', of: 'из', buy_model: 'Купить эту модель', gift_from: 'Подарок от', choose_lang: 'Выбери язык', leader: '🚀 Лидер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 К подарку', rare_hint: 'Редкие модели обычно дороже — точная цена по кнопке «Купить».' },
+    rarity: 'Редкость', total_of: 'Всего таких', of: 'из', buy_model: 'Купить эту модель', gift_from: 'Подарок от', choose_lang: 'Выбери язык', leader: '🚀 Лидер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 К подарку', full_chart: '🔍 На весь экран', alert: '🔔 Уведомить', compare: '⚔️ Сравнить', alert_title: '🔔 Уведомить о цене', alert_text: 'Бот напишет тебе в Telegram, когда цена дойдёт до нужной.', below: 'Дешевле, чем', above: 'Дороже, чем', alert_btn: '🔔 Включить в боте', cmp_title: '⚔️ Сравнение', cmp_pick: 'Выбери второй подарок', pricier: 'дороже в', times: 'раза', models_n: 'Разновидностей', rarest: 'Самая редкая', lb_bot: '🏆 Рейтинг игроков в боте', best: 'Рекорд', theme: 'Тема', th_auto: 'Как в Telegram', th_dark: 'Тёмная', th_light: 'Светлая' , rare_hint: 'Редкие модели обычно дороже — точная цена по кнопке «Купить».' },
   uk: { nav_home: 'Вітрина', nav_fav: 'Обране', nav_port: 'Портфель', nav_wallet: 'Гаманець', nav_more: 'Ще',
     search: 'Знайти подарунок…', all: 'Усі', up: '📈 Ростуть', down: '📉 Падають', top: '🏆 Дорогі', cheap: '🪙 Дешеві', favs: '⭐ Обране',
     cols: 'колекцій', rising: 'ростуть', falling: 'падають', from: 'від', buy: 'Купити від', fav_add: '⭐ В обране', fav_del: '💔 Прибрати',
@@ -34,7 +34,7 @@ const T = {
     more_lang: 'Мова', more_lang_s: 'RU · UA · EN', more_bot: 'Відкрити бота', more_bot_s: 'сповіщення, трейди', game_q: 'Скільки коштує найдешевший', score: 'Очки', next: 'Далі ▶',
     right: '✅ Правильно!', wrong: '❌ Ні, правильно', added: 'Додано', removed: 'Прибрано', copied: 'Готово', shop_title: '🎁 Магазин Telegram', limited: 'залишилось',
     info: 'Лише інформація — не порада, що купувати.', d24: '24 г', d7: '7 днів', nodata: 'мало даних для графіка',
-    rarity: 'Рідкість', total_of: 'Усього таких', of: 'з', buy_model: 'Купити цю модель', gift_from: 'Подарунок від', choose_lang: 'Обери мову', leader: '🚀 Лідер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 До подарунка', rare_hint: 'Рідкісні моделі зазвичай дорожчі — точна ціна за кнопкою «Купити».' },
+    rarity: 'Рідкість', total_of: 'Усього таких', of: 'з', buy_model: 'Купити цю модель', gift_from: 'Подарунок від', choose_lang: 'Обери мову', leader: '🚀 Лідер дня', outsider: '🧊 Аутсайдер', back_gift: '🎁 До подарунка', full_chart: '🔍 На весь екран', alert: '🔔 Сповістити', compare: '⚔️ Порівняти', alert_title: '🔔 Сповіщення про ціну', alert_text: 'Бот напише тобі в Telegram, коли ціна дійде до потрібної.', below: 'Дешевше, ніж', above: 'Дорожче, ніж', alert_btn: '🔔 Увімкнути в боті', cmp_title: '⚔️ Порівняння', cmp_pick: 'Обери другий подарунок', pricier: 'дорожчий у', times: 'рази', models_n: 'Різновидів', rarest: 'Найрідкісніша', lb_bot: '🏆 Рейтинг гравців у боті', best: 'Рекорд', theme: 'Тема', th_auto: 'Як у Telegram', th_dark: 'Темна', th_light: 'Світла' , rare_hint: 'Рідкісні моделі зазвичай дорожчі — точна ціна за кнопкою «Купити».' },
   en: { nav_home: 'Showcase', nav_fav: 'Favorites', nav_port: 'Portfolio', nav_wallet: 'Wallet', nav_more: 'More',
     search: 'Find a gift…', all: 'All', up: '📈 Rising', down: '📉 Falling', top: '🏆 Expensive', cheap: '🪙 Cheap', favs: '⭐ Favorites',
     cols: 'collections', rising: 'rising', falling: 'falling', from: 'from', buy: 'Buy from', fav_add: '⭐ Favorite', fav_del: '💔 Remove',
@@ -47,7 +47,7 @@ const T = {
     more_lang: 'Language', more_lang_s: 'RU · UA · EN', more_bot: 'Open the bot', more_bot_s: 'alerts, trades', game_q: 'How much is the cheapest', score: 'Score', next: 'Next ▶',
     right: '✅ Correct!', wrong: '❌ No, it’s', added: 'Added', removed: 'Removed', copied: 'Done', shop_title: '🎁 Telegram store', limited: 'left',
     info: 'Info only — not advice on what to buy.', d24: '24 h', d7: '7 days', nodata: 'not enough data for a chart',
-    rarity: 'Rarity', total_of: 'Total of these', of: 'of', buy_model: 'Buy this model', gift_from: 'Gift from', choose_lang: 'Choose language', leader: '🚀 Top of the day', outsider: '🧊 Worst of the day', back_gift: '🎁 To gift', rare_hint: 'Rare models are usually pricier — see the exact price via «Buy».' },
+    rarity: 'Rarity', total_of: 'Total of these', of: 'of', buy_model: 'Buy this model', gift_from: 'Gift from', choose_lang: 'Choose language', leader: '🚀 Top of the day', outsider: '🧊 Worst of the day', back_gift: '🎁 To gift', full_chart: '🔍 Fullscreen', alert: '🔔 Alert me', compare: '⚔️ Compare', alert_title: '🔔 Price alert', alert_text: 'The bot will message you in Telegram when the price gets there.', below: 'Cheaper than', above: 'Pricier than', alert_btn: '🔔 Turn on in the bot', cmp_title: '⚔️ Comparison', cmp_pick: 'Pick the second gift', pricier: 'pricier by', times: 'x', models_n: 'Variants', rarest: 'Rarest', lb_bot: '🏆 Player leaderboard in the bot', best: 'Best', theme: 'Theme', th_auto: 'Like Telegram', th_dark: 'Dark', th_light: 'Light' , rare_hint: 'Rare models are usually pricier — see the exact price via «Buy».' },
 };
 let lang = 'ru';
 const t = k => (T[lang] && T[lang][k]) || T.ru[k] || k;
@@ -97,6 +97,12 @@ function langSheet() {
   document.body.appendChild(el);
 }
 const FLAG = { ru: '🇷🇺', uk: '🇺🇦', en: '🇬🇧' };
+let theme = 'auto';
+function applyTheme() {
+  const light = theme === 'light' || (theme === 'auto' && tg && tg.colorScheme === 'light');
+  document.documentElement.classList.toggle('light', light);
+  try { tg.setHeaderColor(light ? '#f4f6fb' : '#0b1020'); tg.setBackgroundColor(light ? '#f4f6fb' : '#0b1020'); } catch {}
+}
 function applyLang() {
   const lb = document.getElementById('langbtn'); if (lb) lb.textContent = FLAG[lang] || '🌍'; document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); }); }
 function mainButton(text, fn) {
@@ -200,6 +206,7 @@ async function gift(slug) {
       <div class="price-row"><span>24h ${chg(c.d) || '—'}</span><span>7d ${chg(c.w) || '—'}</span></div></div>
     <div class="panel"><h3>${t('chart')}<span class="seg"><button data-r="24h" class="${range === '24h' ? 'on' : ''}">${t('d24')}</button><button data-r="7d" class="${range === '7d' ? 'on' : ''}">${t('d7')}</button></span></h3>
       <div id="chart">${chartSvg(range === '24h' ? c.h : c.h7)}</div></div>
+    <div class="row-btns"><a class="btn" href="#/chart/${c.s}">${t('full_chart')}</a><a class="btn" href="#/alert/${c.s}">${t('alert')}</a><a class="btn" href="#/cmp/${c.s}">${t('compare')}</a></div>
     <div class="row-btns"><button class="btn" id="fav">${isFav ? t('fav_del') : t('fav_add')}</button><button class="btn" id="port">${t('to_port')}</button><button class="btn" id="share">${t('share')}</button></div>
     <div class="panel"><h3>${t('variants')}<span class="hint">${c.m || ''}</span></h3><div class="carousel" id="models"><span class="hint">${t('loading')}</span></div><div class="r-legend">${t('rare_legend')}</div></div>
     <button class="btn primary big" id="buy">🛒 ${t('buy')} ${ton(c.f)} TON</button>
@@ -217,6 +224,85 @@ async function gift(slug) {
     const box = $('#models');
     if (box) box.innerHTML = sorted.map((m, i) => { const p = m.c / total * 100; return `<a class="model" href="#/m/${c.s}/${i}"><img loading="lazy" src="${modelImg(c, m)}" ${fallback(c)} alt=""><b>${rarity(p)} ${esc(m.n)}</b><small>${nf(m.c)} ${t('pcs')} · ${nf(p, p < 1 ? 2 : 1)}%</small></a>`; }).join('');
   } catch { const box = $('#models'); if (box) box.innerHTML = '<span class="hint">—</span>'; }
+}
+
+// ---------- 📈 график на весь экран: ведёшь пальцем — видишь цену ----------
+async function bigChart(slug) {
+  const c = bySlug(slug); if (!c) return home();
+  setTab('home'); backButton(true); mainButton(null);
+  const pts = (range === '24h' ? c.h : c.h7) || [];
+  view.innerHTML = `<h2>📈 ${esc(c.n)}</h2>
+    <div class="seg" style="margin-bottom:10px"><button data-r="24h" class="${range === '24h' ? 'on' : ''}">${t('d24')}</button><button data-r="7d" class="${range === '7d' ? 'on' : ''}">${t('d7')}</button></div>
+    <div class="panel big-chart"><div id="tip" class="tip">💎 ${ton(c.f)} TON</div><div id="bc"></div></div>
+    <p class="hint" style="text-align:center">👆 ${lang === 'en' ? 'Slide your finger over the chart' : lang === 'uk' ? 'Веди пальцем по графіку' : 'Веди пальцем по графику'}</p>`;
+  view.querySelectorAll('.seg button').forEach(b => b.onclick = () => { range = b.dataset.r; bigChart(slug); });
+  const box = $('#bc');
+  if (pts.length < 2) { box.innerHTML = `<p class="hint">${t('nodata')}</p>`; return; }
+  const Wd = 340, H = 320, v = pts.map(p => p[1]), mn = Math.min(...v), mx = Math.max(...v), span = mx - mn || 1;
+  const X = i => i / (v.length - 1) * Wd, Y = y => H - 20 - (y - mn) / span * (H - 50);
+  const line = v.map((y, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(y).toFixed(1)}`).join('');
+  const col = v[v.length - 1] >= v[0] ? '#22c55e' : '#ef4444';
+  box.innerHTML = `<svg viewBox="0 0 ${Wd} ${H}" class="chart" style="height:320px" preserveAspectRatio="none">
+    <defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".35"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
+    <path d="${line}L${Wd},${H}L0,${H}Z" fill="url(#gb)"/><path d="${line}" fill="none" stroke="${col}" stroke-width="3" vector-effect="non-scaling-stroke"/>
+    <line id="cur" x1="0" x2="0" y1="0" y2="${H}" stroke="#fff" stroke-opacity=".5" stroke-dasharray="4 4" visibility="hidden"/>
+    <circle id="dot" r="6" fill="${col}" stroke="#fff" stroke-width="2" visibility="hidden"/></svg>`;
+  const svg = box.querySelector('svg'), tip = $('#tip'), cur = svg.querySelector('#cur'), dot = svg.querySelector('#dot');
+  const show = clientX => {
+    const r = svg.getBoundingClientRect(), i = Math.round(Math.min(1, Math.max(0, (clientX - r.left) / r.width)) * (v.length - 1));
+    cur.setAttribute('x1', X(i)); cur.setAttribute('x2', X(i)); cur.setAttribute('visibility', 'visible');
+    dot.setAttribute('cx', X(i)); dot.setAttribute('cy', Y(v[i])); dot.setAttribute('visibility', 'visible');
+    const d = new Date(pts[i][0] * 1000);
+    tip.innerHTML = `💎 <b>${ton(v[i])} TON</b> · ${d.toLocaleString(lang === 'en' ? 'en-US' : 'ru-RU', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}`;
+    if (show.last !== i) { show.last = i; try { tg.HapticFeedback.selectionChanged(); } catch {} }
+  };
+  svg.addEventListener('pointermove', e => show(e.clientX));
+  svg.addEventListener('pointerdown', e => show(e.clientX));
+  svg.addEventListener('touchmove', e => { e.preventDefault(); show(e.touches[0].clientX); }, { passive: false });
+}
+
+// ---------- 🔔 уведомление о цене — включается в боте по ссылке ----------
+function alertView(slug) {
+  const c = bySlug(slug); if (!c) return home();
+  setTab('home'); backButton(true); mainButton(null);
+  view.innerHTML = `<h2>${t('alert_title')}</h2><div class="gift-hero" style="padding:4px 0 10px"><img src="${img(c)}" alt="" style="width:40%"><h1>${esc(c.n)}</h1><div class="price-big">💎 ${ton(c.f)} TON</div></div>
+    <div class="panel"><p class="hint" style="margin-top:0">${t('alert_text')}</p>
+      <div class="seg" style="margin-bottom:10px"><button data-d="b" class="on">📉 ${t('below')}</button><button data-d="a">📈 ${t('above')}</button></div>
+      <div class="calc-in"><input id="ap" type="number" inputmode="decimal" value="${Math.round(c.f * 0.9)}"><select disabled><option>TON</option></select></div>
+      <div class="chips" style="margin-top:10px">${[-20, -10, -5, 5, 10, 20].map(p => `<button class="chip" data-p="${p}">${p > 0 ? '+' : ''}${p}%</button>`).join('')}</div>
+      <button class="btn primary big" id="go">${t('alert_btn')}</button></div>`;
+  let dir = 'b';
+  view.querySelectorAll('.seg button').forEach(b => b.onclick = () => { dir = b.dataset.d; view.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x === b)); haptic(); });
+  view.querySelectorAll('.chip').forEach(b => b.onclick = () => { const p = Number(b.dataset.p); $('#ap').value = Math.round(c.f * (1 + p / 100)); dir = p < 0 ? 'b' : 'a'; view.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x.dataset.d === dir)); haptic(); });
+  $('#go').onclick = () => {
+    const price = Math.max(0, Number($('#ap').value) || 0);
+    const u = `https://t.me/tgmenubuilder_bot?start=t_${c.s}_${dir}_${Math.round(price * 100)}`;
+    try { tg.HapticFeedback.notificationOccurred('success'); tg.openTelegramLink(u); } catch { open(u); }
+  };
+}
+
+// ---------- ⚔️ сравнение ----------
+async function compareView(slug, other) {
+  const A1 = bySlug(slug); if (!A1) return home();
+  setTab('home'); backButton(true); mainButton(null);
+  const B1 = other && bySlug(other);
+  if (!B1) {
+    view.innerHTML = `<h2>${t('cmp_title')}: ${esc(A1.n)}</h2><label class="search">🔍<input id="cq" placeholder="${t('cmp_pick')}"></label><div class="list" id="cl"></div>`;
+    const draw = q => { const s = shortName(q); $('#cl').innerHTML = D.cols.filter(c => c.s !== A1.s && (!s || shortName(c.n).includes(s))).slice(0, 30).map(c => `<a class="item" href="#/cmp/${A1.s}/${c.s}"><img src="${img(c)}" alt=""><div class="grow"><b>${esc(c.n)}</b><span class="hint">💎 ${ton(c.f)} TON</span></div></a>`).join(''); };
+    $('#cq').oninput = e => draw(e.target.value); draw('');
+    return;
+  }
+  const [ma, mb] = await Promise.all([modelsOf(A1).catch(() => []), modelsOf(B1).catch(() => [])]);
+  const ratio = Math.max(A1.f, B1.f) / Math.min(A1.f, B1.f);
+  const win = (x, y) => x > y ? ' 🏆' : '';
+  const col = (c, ms) => `<a class="cmp-col" href="#/g/${c.s}"><img src="${img(c)}" alt=""><b>${esc(c.n)}</b></a>`;
+  const row = (k, x, y) => `<div class="cmp-row"><span>${x}</span><small>${k}</small><span>${y}</span></div>`;
+  view.innerHTML = `<h2>${t('cmp_title')}</h2><div class="cmp-head">${col(A1, ma)}<div class="vs">VS</div>${col(B1, mb)}</div>
+    <div class="panel">${row('💎 TON', ton(A1.f) + win(A1.f, B1.f), ton(B1.f) + win(B1.f, A1.f))}${row('⭐', stars(A1.f), stars(B1.f))}${row('💵', usd(A1.f), usd(B1.f))}
+      ${row('24h', chg(A1.d) || '—', chg(B1.d) || '—')}${row('7d', chg(A1.w) || '—', chg(B1.w) || '—')}${row('🧬 ' + t('models_n'), ma.length || '—', mb.length || '—')}
+      ${row('💎 ' + t('rarest'), ma[0] ? esc(ma[0].n) : '—', mb[0] ? esc(mb[0].n) : '—')}</div>
+    <p style="text-align:center"><b>${esc(A1.f >= B1.f ? A1.n : B1.n)}</b> ${t('pricier')} <b>${nf(ratio, ratio < 10 ? 1 : 0)}</b> ${t('times')}</p>
+    <a class="btn big" href="#/cmp/${A1.s}">🔄 ${t('cmp_pick')}</a>`;
 }
 
 // ---------- ⭐ избранное ----------
@@ -284,8 +370,12 @@ function more() {
     <a href="#/game"><span>🎯</span><b>${t('more_game')}</b><small>${t('more_game_s')}</small></a>
     <a href="#/shop"><span>🎁</span><b>${t('more_shop')}</b><small>${t('more_shop_s')}</small></a>
     <button id="bot"><span>🤖</span><b>${t('more_bot')}</b><small>${t('more_bot_s')}</small></button></div>
+    <div class="panel"><h3>🎨 ${t('theme')}</h3><div class="langs">${[['auto', t('th_auto')], ['dark', '🌙 ' + t('th_dark')], ['light', '☀️ ' + t('th_light')]].map(([k, s]) => `<button data-th="${k}" class="${theme === k ? 'on' : ''}">${s}</button>`).join('')}</div></div>
+    <button class="btn big" id="lb">${t('lb_bot')}</button>
     <div class="panel"><h3>🌍 ${t('more_lang')}</h3><div class="langs">${['ru', 'uk', 'en'].map(l => `<button data-l="${l}" class="${lang === l ? 'on' : ''}">${{ ru: '🇷🇺 RU', uk: '🇺🇦 UA', en: '🇬🇧 EN' }[l]}</button>`).join('')}</div></div>`;
-  view.querySelectorAll('.langs button').forEach(b => b.onclick = () => { lang = b.dataset.l; store.set('lang', lang); applyLang(); haptic(); more(); });
+  view.querySelectorAll('[data-th]').forEach(b => b.onclick = () => { theme = b.dataset.th; store.set('theme', theme); applyTheme(); haptic(); more(); });
+  $('#lb').onclick = () => { try { tg.openTelegramLink('https://t.me/tgmenubuilder_bot?start=glb'); } catch { open('https://t.me/tgmenubuilder_bot?start=glb'); } };
+  view.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { lang = b.dataset.l; store.set('lang', lang); applyLang(); haptic(); more(); });
   $('#bot').onclick = () => { try { tg.openTelegramLink('https://t.me/tgmenubuilder_bot'); } catch { open('https://t.me/tgmenubuilder_bot'); } };
 }
 function calc() {
@@ -328,6 +418,9 @@ function route() {
   if (!D) return;
   const h = location.hash || '#/';
   if (h.startsWith('#/g/')) return gift(decodeURIComponent(h.slice(4)));
+  if (h.startsWith('#/chart/')) return bigChart(decodeURIComponent(h.slice(8)));
+  if (h.startsWith('#/alert/')) return alertView(decodeURIComponent(h.slice(8)));
+  if (h.startsWith('#/cmp/')) { const [x, y] = h.slice(6).split('/'); return compareView(decodeURIComponent(x), y && decodeURIComponent(y)); }
   if (h.startsWith('#/m/')) { const [s, i] = h.slice(4).split('/'); return model(decodeURIComponent(s), Number(i) || 0); }
   view.ontouchstart = view.ontouchend = null;
   ({ '#/fav': favs, '#/port': port, '#/wallet': wallet, '#/more': more, '#/calc': calc, '#/game': game, '#/shop': shop }[h] || home)();
@@ -337,7 +430,7 @@ function route() {
 (async function init() {
   if (tg) {
     tg.ready(); tg.expand();
-    try { tg.setHeaderColor('#0b1020'); tg.setBackgroundColor('#0b1020'); } catch {}
+
     try { tg.BackButton.onClick(() => history.length > 1 ? history.back() : (location.hash = '#/')); } catch {}
   }
   view.innerHTML = `<div class="skeleton-grid">${'<div class="skel"></div>'.repeat(8)}</div>`;
@@ -347,6 +440,9 @@ function route() {
   try { FAV = JSON.parse((await store.get('fav')) || '[]'); } catch { FAV = []; }
   try { PORT = JSON.parse((await store.get('port')) || '{}'); } catch { PORT = {}; }
   SCORE = Number(await store.get('score')) || 0;
+  theme = (await store.get('theme')) || 'auto';
+  applyTheme();
+  try { tg.onEvent('themeChanged', applyTheme); } catch {}
   applyLang();
   await load();
   // открыли по ссылке на конкретный подарок: t.me/bot/Giftscout?startapp=plushpepe
