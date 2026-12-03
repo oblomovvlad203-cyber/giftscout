@@ -17,7 +17,7 @@ const T = {
     no_port: 'Пусто. Открой подарок и нажми «💼 В портфель» — или подключи кошелёк.', port_total: 'Портфель стоит', updated: 'обновлено',
     wallet_title: '👛 Кошелёк', wallet_text: 'Подключи TON-кошелёк — покажу баланс и NFT-подарки. Только просмотр: приложение ничего не может отправить.',
     wallet_bal: 'Баланс', wallet_gifts: 'NFT-подарки в кошельке', wallet_none: 'NFT-подарков нет', wallet_to_port: '💼 Перенести в портфель', wallet_err: 'Не получилось загрузить кошелёк',
-    more_calc: 'Калькулятор', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴', more_game: 'Угадай цену', more_game_s: 'мини-игра', more_shop: 'Магазин Telegram', more_shop_s: 'обычные подарки',
+    more_calc: 'Калькулятор', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴ ↔ ₽', more_game: 'Угадай цену', more_game_s: 'мини-игра', more_shop: 'Магазин Telegram', more_shop_s: 'обычные подарки',
     more_lang: 'Язык', more_lang_s: 'RU · UA · EN', more_bot: 'Открыть бота', more_bot_s: 'уведомления, трейды', game_q: 'Сколько стоит самый дешёвый', score: 'Очки', next: 'Дальше ▶',
     right: '✅ Правильно!', wrong: '❌ Нет, правильно', added: 'Добавлено', removed: 'Убрано', copied: 'Готово', shop_title: '🎁 Магазин Telegram', limited: 'осталось',
     info: 'Только информация — не совет, что покупать.', d24: '24 ч', d7: '7 дней', nodata: 'мало данных для графика',
@@ -30,7 +30,7 @@ const T = {
     no_port: 'Порожньо. Відкрий подарунок і натисни «💼 У портфель» — або підключи гаманець.', port_total: 'Портфель коштує', updated: 'оновлено',
     wallet_title: '👛 Гаманець', wallet_text: 'Підключи TON-гаманець — покажу баланс і NFT-подарунки. Лише перегляд: застосунок нічого не може надіслати.',
     wallet_bal: 'Баланс', wallet_gifts: 'NFT-подарунки в гаманці', wallet_none: 'NFT-подарунків немає', wallet_to_port: '💼 Перенести в портфель', wallet_err: 'Не вдалося завантажити гаманець',
-    more_calc: 'Калькулятор', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴', more_game: 'Вгадай ціну', more_game_s: 'міні-гра', more_shop: 'Магазин Telegram', more_shop_s: 'звичайні подарунки',
+    more_calc: 'Калькулятор', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴ ↔ ₽', more_game: 'Вгадай ціну', more_game_s: 'міні-гра', more_shop: 'Магазин Telegram', more_shop_s: 'звичайні подарунки',
     more_lang: 'Мова', more_lang_s: 'RU · UA · EN', more_bot: 'Відкрити бота', more_bot_s: 'сповіщення, трейди', game_q: 'Скільки коштує найдешевший', score: 'Очки', next: 'Далі ▶',
     right: '✅ Правильно!', wrong: '❌ Ні, правильно', added: 'Додано', removed: 'Прибрано', copied: 'Готово', shop_title: '🎁 Магазин Telegram', limited: 'залишилось',
     info: 'Лише інформація — не порада, що купувати.', d24: '24 г', d7: '7 днів', nodata: 'мало даних для графіка',
@@ -43,7 +43,7 @@ const T = {
     no_port: 'Empty. Open a gift and tap «💼 To portfolio» — or connect a wallet.', port_total: 'Portfolio value', updated: 'updated',
     wallet_title: '👛 Wallet', wallet_text: 'Connect a TON wallet — I’ll show the balance and NFT gifts. View only: the app can’t send anything.',
     wallet_bal: 'Balance', wallet_gifts: 'NFT gifts in wallet', wallet_none: 'No NFT gifts', wallet_to_port: '💼 Move to portfolio', wallet_err: 'Couldn’t load the wallet',
-    more_calc: 'Calculator', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴', more_game: 'Guess the price', more_game_s: 'mini game', more_shop: 'Telegram store', more_shop_s: 'regular gifts',
+    more_calc: 'Calculator', more_calc_s: 'TON ↔ ⭐ ↔ $ ↔ ₴ ↔ ₽', more_game: 'Guess the price', more_game_s: 'mini game', more_shop: 'Telegram store', more_shop_s: 'regular gifts',
     more_lang: 'Language', more_lang_s: 'RU · UA · EN', more_bot: 'Open the bot', more_bot_s: 'alerts, trades', game_q: 'How much is the cheapest', score: 'Score', next: 'Next ▶',
     right: '✅ Correct!', wrong: '❌ No, it’s', added: 'Added', removed: 'Removed', copied: 'Done', shop_title: '🎁 Telegram store', limited: 'left',
     info: 'Info only — not advice on what to buy.', d24: '24 h', d7: '7 days', nodata: 'not enough data for a chart',
@@ -74,6 +74,9 @@ const ton = v => nf(v, v < 10 ? 2 : v < 1000 ? 1 : 0);
 const stars = v => nf(v * D.ton.usd / D.starUsd);
 const usd = v => '$' + nf(v * D.ton.usd, v * D.ton.usd < 100 ? 2 : 0);
 const uah = v => nf(v * D.ton.uah) + ' ₴';
+const rub = v => D.ton.rub ? nf(v * D.ton.rub) + ' ₽' : '';
+const rubSpan = v => D.ton.rub ? `<span>🇷🇺 ${rub(v)}</span>` : '';
+const rubDot = v => D.ton.rub ? ' · ' + rub(v) : '';
 const chg = p => p == null ? '' : `<span class="${p >= 0 ? 'up' : 'down'}">${p >= 0 ? '▲' : '▼'} ${nf(Math.abs(p), 1)}%</span>`;
 const buyUrl = c => c.i ? `https://fragment.com/gift/${c.i}` : `https://fragment.com/gifts/${c.s}?sort=price_asc&filter=sale`;
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
@@ -84,7 +87,7 @@ async function load(force) {
     D = await r.json();
     localStorage.setItem('cache', JSON.stringify(D));
   } catch { D = D || JSON.parse(localStorage.getItem('cache') || 'null'); }
-  if (D) $('#rate').textContent = `1 TON = $${nf(D.ton.usd, 2)} · ${nf(D.ton.uah, 2)} ₴ · ⭐ ${nf(D.ton.usd / D.starUsd)}`;
+  if (D) $('#rate').textContent = `1 TON = $${nf(D.ton.usd, 2)} · ${nf(D.ton.uah, 2)} ₴${D.ton.rub ? ' · ' + nf(D.ton.rub, 2) + ' ₽' : ''} · ⭐ ${nf(D.ton.usd / D.starUsd)}`;
 }
 
 // ---------- мелочи интерфейса ----------
@@ -260,7 +263,7 @@ async function model(slug, idx) {
     <div class="hero" style="margin-top:12px"><div class="stat"><b>${nf(p, p < 1 ? 2 : 1)}%</b><span>${t('rarity')}</span></div>
       <div class="stat"><b>${nf(m.c)}</b><span>${t('total_of')}</span></div><div class="stat"><b>#${i + 1}</b><span>${t('of')} ${n}</span></div></div>
     <div class="panel"><div class="hint">${t('gift_from')}</div><div class="price-big" style="margin:4px 0">💎 ${ton(c.f)} TON</div>
-      <div class="price-row" style="justify-content:flex-start"><span>⭐ ${stars(c.f)}</span><span>💵 ${usd(c.f)}</span><span>🇺🇦 ${uah(c.f)}</span></div>
+      <div class="price-row" style="justify-content:flex-start"><span>⭐ ${stars(c.f)}</span><span>💵 ${usd(c.f)}</span><span>🇺🇦 ${uah(c.f)}</span>${rubSpan(c.f)}</div>
       <p class="hint">${t('rare_hint')}</p></div>
     <div class="row-btns" style="grid-template-columns:1fr 1fr 1fr"><a class="btn" href="#/m/${c.s}/${(i - 1 + n) % n}">◀️</a><a class="btn" href="#/g/${c.s}">${t('back_gift')}</a><a class="btn" href="#/m/${c.s}/${(i + 1) % n}">▶️</a></div>
     <button class="btn primary big" id="buy">🛒 ${t('buy_model')}</button>`;
@@ -280,7 +283,7 @@ async function gift(slug) {
   view.innerHTML = `
     <div class="gift-hero"><img src="${img(c)}" alt=""><h1>${esc(c.n)}</h1>
       <div class="price-big">💎 ${ton(c.f)} TON</div>
-      <div class="price-row"><span>⭐ ${stars(c.f)}</span><span>💵 ${usd(c.f)}</span><span>🇺🇦 ${uah(c.f)}</span></div>
+      <div class="price-row"><span>⭐ ${stars(c.f)}</span><span>💵 ${usd(c.f)}</span><span>🇺🇦 ${uah(c.f)}</span>${rubSpan(c.f)}</div>
       <div class="price-row"><span>24h ${chg(c.d) || '—'}</span><span>7d ${chg(c.w) || '—'}</span></div></div>
     <div class="panel"><h3>${t('chart')}<span class="seg"><button data-r="24h" class="${range === '24h' ? 'on' : ''}">${t('d24')}</button><button data-r="7d" class="${range === '7d' ? 'on' : ''}">${t('d7')}</button></span></h3>
       <div id="chart">${chartSvg(range === '24h' ? c.h : c.h7)}</div></div>
@@ -401,7 +404,7 @@ function port() {
   const items = Object.entries(PORT).map(([s, q]) => ({ c: bySlug(s), q })).filter(x => x.c && x.q > 0);
   const total = items.reduce((s, x) => s + x.c.f * x.q, 0);
   view.innerHTML = `<h2>💼 ${t('nav_port')}</h2>` + (items.length ? `
-    <div class="total"><span class="hint">${t('port_total')}</span><b>💎 ${ton(total)} TON</b><span>⭐ ${stars(total)} · ${usd(total)} · ${uah(total)}</span></div>
+    <div class="total"><span class="hint">${t('port_total')}</span><b>💎 ${ton(total)} TON</b><span>⭐ ${stars(total)} · ${usd(total)} · ${uah(total)}${rubDot(total)}</span></div>
     <div class="list">${items.map(({ c, q }) => `<div class="item"><img src="${img(c)}" alt=""><a class="grow" href="#/g/${c.s}"><b>${esc(c.n)}</b><span class="hint">${ton(c.f * q)} TON ${chg(c.d)}</span></a>
       <div class="stepper"><button data-s="${c.s}" data-d="-1">−</button><b>${q}</b><button data-s="${c.s}" data-d="1">+</button></div></div>`).join('')}</div>
     <p class="hint" style="text-align:center;margin-top:10px">${t('info')}</p>` : `<div class="empty"><div>💼</div>${t('no_port')}</div>`);
@@ -437,7 +440,7 @@ async function showWallet() {
     for (const it of nfts.nft_items || []) { if (it.trust !== 'whitelist') continue; const c = D.cols.find(x => x.n === (it.collection && it.collection.name)); if (c) found[c.s] = (found[c.s] || 0) + 1; }
     const list = Object.entries(found).map(([s, q]) => ({ c: bySlug(s), q }));
     const val = list.reduce((s, x) => s + x.c.f * x.q, 0);
-    box.innerHTML = `<div class="total"><span class="hint">${t('wallet_bal')}</span><b>💎 ${ton(bal)} TON</b><span>${usd(bal)} · ${uah(bal)}</span></div>
+    box.innerHTML = `<div class="total"><span class="hint">${t('wallet_bal')}</span><b>💎 ${ton(bal)} TON</b><span>${usd(bal)} · ${uah(bal)}${rubDot(bal)}</span></div>
       <h3>${t('wallet_gifts')}</h3>` + (list.length ? `<div class="list">${list.map(({ c, q }) => `<a class="item" href="#/g/${c.s}"><img src="${img(c)}" alt=""><div class="grow"><b>${esc(c.n)} ×${q}</b><span class="hint">${ton(c.f * q)} TON</span></div></a>`).join('')}</div>
       <div class="total" style="margin-top:12px"><b>💎 ${ton(val + bal)} TON</b><span>TON + NFT</span></div>
       <button class="btn primary big" id="w2p">${t('wallet_to_port')}</button>` : `<p class="hint">${t('wallet_none')}</p>`);
@@ -457,6 +460,7 @@ function more() {
     <a href="#/shop"><span>🎁</span><b>${t('more_shop')}</b><small>${t('more_shop_s')}</small></a>
     <button id="bot"><span>🤖</span><b>${t('more_bot')}</b><small>${t('more_bot_s')}</small></button>
     <button id="chan"><span>📣</span><b>@giftscout_news</b><small>${lang === 'en' ? 'our channel' : lang === 'uk' ? 'наш канал' : 'наш канал'}</small></button></div>
+    <div class="panel"><p class="hint" style="margin:0">${lang === 'en' ? '🇺🇦 The author of this bot is from Ukraine. Ruble prices are added just for convenience: the bot is for everyone who loves Telegram gifts 💙💛' : lang === 'uk' ? '🇺🇦 Автор бота — з України. Ціни в рублях додані просто для зручності: бот для всіх, хто любить подарунки Telegram 💙💛' : '🇺🇦 Автор бота — из Украины. Цены в рублях добавлены просто для удобства: бот для всех, кто любит подарки Telegram 💙💛'}</p></div>
     <div class="panel"><h3>🎨 ${t('theme')}</h3><div class="langs">${[['auto', t('th_auto')], ['dark', '🌙 ' + t('th_dark')], ['light', '☀️ ' + t('th_light')]].map(([k, s]) => `<button data-th="${k}" class="${theme === k ? 'on' : ''}">${s}</button>`).join('')}</div></div>
     <button class="btn big" id="lb">${t('lb_bot')}</button>
     <div class="panel"><h3>🌍 ${t('more_lang')}</h3><div class="langs">${['ru', 'uk', 'en'].map(l => `<button data-l="${l}" class="${lang === l ? 'on' : ''}">${{ ru: '🇷🇺 RU', uk: '🇺🇦 UA', en: '🇬🇧 EN' }[l]}</button>`).join('')}</div></div>`;
@@ -468,11 +472,11 @@ function more() {
 }
 function calc() {
   setTab('more'); backButton(true); mainButton(null);
-  view.innerHTML = `<h2>🧮 ${t('more_calc')}</h2><div class="panel"><div class="calc-in"><input id="n" type="number" inputmode="decimal" value="10"><select id="u"><option value="ton">TON</option><option value="star">⭐</option><option value="usd">$</option><option value="uah">₴</option></select></div><div class="conv" id="out"></div></div>`;
+  view.innerHTML = `<h2>🧮 ${t('more_calc')}</h2><div class="panel"><div class="calc-in"><input id="n" type="number" inputmode="decimal" value="10"><select id="u"><option value="ton">TON</option><option value="star">⭐</option><option value="usd">$</option><option value="uah">₴</option>${D.ton.rub ? '<option value="rub">₽</option>' : ''}</select></div><div class="conv" id="out"></div></div>`;
   const run = () => {
     const n = Number($('#n').value) || 0, u = $('#u').value;
-    const tonV = u === 'ton' ? n : u === 'star' ? n * D.starUsd / D.ton.usd : u === 'usd' ? n / D.ton.usd : n / D.ton.uah;
-    $('#out').innerHTML = `<div><span class="hint">💎 TON</span><b>${ton(tonV)}</b></div><div><span class="hint">⭐</span><b>${stars(tonV)}</b></div><div><span class="hint">💵 $</span><b>${usd(tonV)}</b></div><div><span class="hint">🇺🇦 ₴</span><b>${uah(tonV)}</b></div>`;
+    const tonV = u === 'ton' ? n : u === 'star' ? n * D.starUsd / D.ton.usd : u === 'usd' ? n / D.ton.usd : u === 'rub' ? n / D.ton.rub : n / D.ton.uah;
+    $('#out').innerHTML = `<div><span class="hint">💎 TON</span><b>${ton(tonV)}</b></div><div><span class="hint">⭐</span><b>${stars(tonV)}</b></div><div><span class="hint">💵 $</span><b>${usd(tonV)}</b></div><div><span class="hint">🇺🇦 ₴</span><b>${uah(tonV)}</b></div>${D.ton.rub ? `<div><span class="hint">🇷🇺 ₽</span><b>${rub(tonV)}</b></div>` : ''}`;
   };
   $('#n').oninput = run; $('#u').onchange = run; run();
 }
