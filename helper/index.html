@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Помощник</title>
+<style>body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#0f0c29;color:#fff;font:16px system-ui;text-align:center}</style></head>
+<body><div id="t">⏳ Загружаю…</div><script>
+fetch('api.json?'+Date.now()).then(r=>r.json()).then(j=>{location.replace(j.api+'/'+location.search+location.hash)})
+.catch(()=>{document.getElementById('t').innerHTML='😴 Бот сейчас выключен.<br>Попробуй позже.'});
+</script></body></html>
