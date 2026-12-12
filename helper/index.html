@@ -3,6 +3,8 @@
 <body><div id="t">⏳ Загружаю…</div><script>
 const T=document.getElementById('t');let n=0;
 const ping=u=>Promise.race([fetch(u+'/ping',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0}),new Promise((_,f)=>setTimeout(f,5000))]);
-(async function go(){try{const j=await (await fetch('api.json?'+Date.now(),{cache:'no-store'})).json();await ping(j.api);location.replace(j.api+'/'+location.search+location.hash);}
-catch(e){if(++n<=12){T.innerHTML='⏳ Бот перезапускается…<br><small style="opacity:.6">подожди немного</small>';setTimeout(go,5000);}else T.innerHTML='😴 Бот сейчас выключен.<br>Попробуй позже.';}})();
+const P=location.pathname.split('/').filter(Boolean),RAW=location.hostname.endsWith('github.io')?'https://raw.githubusercontent.com/'+location.hostname.split('.')[0]+'/'+P[0]+'/main/'+P.slice(1).join('/')+'/api.json':'';
+const src=async()=>{for(const u of [RAW,'api.json'].filter(Boolean)){try{const j=await (await fetch(u+'?'+Date.now(),{cache:'no-store'})).json();await ping(j.api);return j;}catch{}}throw 0};
+(async function go(){try{const j=await src();location.replace(j.api+'/'+location.search+location.hash);}
+catch(e){if(++n<=36){T.innerHTML='⏳ Бот перезапускается…<br><small style="opacity:.6">подожди немного</small>';setTimeout(go,5000);}else T.innerHTML='😴 Бот сейчас выключен.<br>Попробуй позже.';}})();
 </script></body></html>
